@@ -1,0 +1,9 @@
+{
+  "name": "Mileage Tracker - Business Trip Logger",
+  "short_name": "Mileage",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fd",
+  "theme_color": "#06376b"
+}
