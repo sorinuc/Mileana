@@ -1,6 +1,6 @@
 {
-  "name": "Mileage Tracker - Business Trip Logger",
-  "short_name": "Mileage",
+  "name": "Mileana - Business Trip Logger",
+  "short_name": "Mileana",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
