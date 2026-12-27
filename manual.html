@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mileana &ndash; How to use it</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#eef2f8;color:#14243a}
+header{background:#06376b;color:#fff;padding:24px 18px;text-align:center}
+header h1{margin:0;font-size:28px}header p{margin:4px 0 0;opacity:.85}
+main{max-width:620px;margin:auto;padding:16px}
+h2{margin:34px 0 8px;font-size:23px;border-bottom:4px solid;padding-bottom:6px}
+.a h2{border-color:#43a047}.b h2{border-color:#2196f3}
+h3{margin:26px 0 6px;font-size:18px;display:flex;gap:10px;align-items:center}
+.n{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;background:#2196f3}
+.a .n{background:#2e7d32}
+.choose{display:grid;gap:10px;margin-top:6px}
+.choose a{display:block;background:#fff;border-radius:14px;padding:14px;text-decoration:none;color:inherit;border-left:8px solid}
+.choose .ca{border-color:#43a047}.choose .cb{border-color:#2196f3}
+.flow{background:#fff;border-radius:14px;padding:12px;font-weight:700;text-align:center;line-height:2}
+.flow span{background:#e3ebf7;border-radius:8px;padding:3px 9px;white-space:nowrap}
+.phone{background:#101b2c;color:#eaf1fa;border-radius:22px;padding:12px;margin:10px auto;max-width:330px;font-size:13px;border:5px solid #2b3a52}
+.phone .c{background:#1c2c40;border:1px solid #40516b;border-radius:12px;padding:10px;margin-bottom:8px}
+.phone .t{font-weight:800;font-size:15px;margin:0 0 8px}
+.f{display:grid;grid-template-columns:92px 1fr;gap:6px;align-items:center;margin-bottom:7px;font-weight:700}
+.i{border:1px solid #6b809b;border-radius:8px;padding:7px 9px;background:#142238;font-weight:400;white-space:nowrap;overflow:hidden}
+.btn{border-radius:10px;padding:10px;text-align:center;font-weight:800;color:#fff;margin-top:6px}
+.g{background:#087f36}.y{background:#ffbd12;color:#14243a}.r{background:#c92a2a}.o{border:1px solid #aabbd0;background:#23354a}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.pin{display:flex;gap:6px}.pin .i{flex:1}.pin b{border:1px solid #aabbd0;border-radius:8px;padding:5px 9px}
+.tap{outline:1px solid #60a5fa;box-shadow:0 0 10px 2px #60a5fa}
+.bar{display:flex;justify-content:space-around;border-top:1px solid #40516b;padding-top:8px;color:#8fa3bd;font-size:11px}
+.bar b{color:#4da3ff}
+.stop{border:3px solid #e53935!important}.stop.two{border-color:#ff8c00!important}
+.glow{box-shadow:0 0 0 1px #60a5fa,0 0 10px 2px #60a5fa}.win p{margin:0 0 4px;font-size:14px}
+.phone .t.s{font-family:Bahnschrift,'DIN Alternate','Segoe UI',sans-serif;font-size:17px}.phone .t.s::before{content:'\27A4  ';color:#ffbd12}
+.phone .btn{font-family:Bahnschrift,'DIN Alternate','Segoe UI',sans-serif;font-weight:600}
+.pink{color:#1d4ed8;font-weight:700}
+.tip{background:#fff8e1;border-left:6px solid #ffbd12;border-radius:8px;padding:10px 14px;margin:12px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+td{padding:10px;border-bottom:1px solid #dde5f0;vertical-align:top}td:first-child{font-weight:700;width:42%}
+@media print{body{background:#fff}.phone{-webkit-print-color-adjust:exact;print-color-adjust:exact}h3,.phone{break-inside:avoid}}
+.phone .t.s{display:flex;gap:7px;align-items:center}.phone .t.s::after{content:'?';margin-left:auto;border:1px solid #6b809b;border-radius:8px;padding:0 10px}
+.phone .btn{border-radius:8px}.ct{text-align:center;color:#a9b8cf;margin-top:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>&#128663; Mileana</h1>
+<p>How to log a business trip</p>
+</header>
+<main>
+<p><i>Opened this from the app? Close this page to go back to Mileana.</i></p>
+
+<p>A <b>trip</b> starts when you leave and ends when you are done. Every place you visit on the way is a <b>stop</b>.</p>
+<p>There are two ways to do it. Pick one:</p>
+<div class="tip"><b>Lost? Follow the blue glow.</b> On each screen the app lights up the next thing to do. A box that glows: tap it, check it or fill it in, then tap somewhere else and the glow moves on. You may always tap a button yourself.</div>
+<div class="choose">
+<a class="ca" href="#simple"><b>A. Without planning</b><br>You just drive. You add each stop when you get there.</a>
+<a class="cb" href="#plan"><b>B. With planning</b><br>You already know the addresses. You enter them first, then tap &ldquo;Arrived&rdquo; at each one.</a>
+</div>
+<div class="tip"><b>Help on every screen.</b> Tap <b>?</b> at the top right for a few short steps about that screen. Tap <b>OK</b> to close it, or <b>See Manual</b> to open this page.</div>
+<p><span class="pink">A blue frame</span> in the pictures shows what to tap. The buttons at the bottom of the app are: <b>Home</b> (your trip), <b>Plan</b>, <b>History</b>, <b>Reports</b>, <b>Settings</b>.</p>
+
+<section class="a" id="simple">
+<h2>A. Without planning</h2>
+<div class="flow"><span>Start Trip</span> &rarr; <span>Add Stop</span> &rarr; <span>Save Stop</span> &rarr; <span>End Trip</span></div>
+
+<h3><span class="n">1</span>Start the trip (before you drive)</h3>
+<p>Open <b>Home</b>. Check that <b>Starting odo</b> matches the number on your car&rsquo;s dashboard. The address is optional: your home address from Settings is already filled in. Tap <b>Start Trip</b>.</p>
+<div class="phone">
+<div class="t s">Start Trip</div><div class="c">
+<div class="f"><span>Starting odo</span><div class="i">1250</div></div>
+<div class="f"><span>Purpose</span><div class="i">Showing Property &#9662;</div></div>
+<div class="pin"><b>&#128205;</b><div class="i">Your home address</div></div>
+<div class="btn g tap">&#9654; Start Trip</div></div>
+<div class="bar"><b>Home</b><span>Plan</span><span>History</span><span>Reports</span><span>Settings</span></div>
+</div>
+
+<h3><span class="n">2</span>You arrived somewhere: add a stop</h3>
+<p>Tap <b>Add Stop</b>.</p>
+<div class="phone">
+<div class="t s">Trip in Progress</div><div class="c">
+<div class="f"><span>Starting odo</span><div class="i">1250</div></div>
+<div class="f"><span>From</span><div class="i">Your home address</div></div></div>
+<div class="row"><div class="btn y tap">&#128205; Add Stop</div><div class="btn r">&#9632; End Trip</div></div><div class="ct">&#10005; Cancel Trip</div>
+</div>
+
+<h3><span class="n">3</span>Fill in the stop and save it</h3>
+<p>Type the <b>Client</b>. Correct the <b>Odometer</b> to what the dashboard shows. The app finds your address by GPS; if it is empty or wrong, tap the pin &#128205; or type it. Tap <b>Save Stop</b>.</p>
+<div class="phone">
+<div class="t s">Add Stop</div><div class="c">
+<div class="f"><span>Purpose</span><div class="i">Showing Property &#9662;</div></div>
+<div class="f"><span>Client</span><div class="i">Smith family</div></div>
+<div class="f"><span>Odometer</span><div class="i">1258</div></div>
+<div class="pin"><b>&#128205;</b><div class="i">250 Example Ave, Las Vegas</div></div>
+<div class="row"><div class="btn y tap">Save Stop</div><div class="btn o">Cancel</div></div></div>
+</div>
+<p>More places to visit? Repeat steps 2 and 3 at each one.</p>
+
+<h3><span class="n">4</span>End the trip</h3>
+<p>When you finish driving (usually back home), tap <b>End Trip</b> and follow <a href="#end">&ldquo;Ending a trip&rdquo;</a> below.</p>
+</section>
+
+<section class="b" id="plan">
+<h2>B. With planning</h2>
+<div class="flow"><span>Plan</span> &rarr; <span>Start Trip</span> &rarr; <span>Go</span> &rarr; <span>Arrived</span> &rarr; <span>Save Stop</span> &rarr; <span>End Trip</span></div>
+
+<h3><span class="n">1</span>Enter the places (any time before, even at the kitchen table)</h3>
+<p>Tap <b>Plan</b>. Type the <b>Client</b> and the <b>Address</b> (pick a suggestion when it appears), then tap <b>Add to Plan</b>. Do this for every place.</p>
+<div class="phone">
+<div class="t s">Plan Stops</div><div class="c">
+<div class="f"><span>Client</span><div class="i">Smith family</div></div>
+<div class="f"><span>Address</span><div class="i">250 Example Ave</div></div>
+<div class="btn g tap">Add to Plan</div></div>
+<div class="bar"><span>Home</span><b>Plan</b><span>History</span><span>Reports</span><span>Settings</span></div>
+</div>
+
+<h3><span class="n">2</span>Put them in the order you will drive</h3>
+<p>Use &#9650; &#9660; to move a stop up or down. <b>Remove</b> deletes it. <b>Open Route</b> shows the whole trip on the map.</p>
+<div class="tip"><b>The map opens in a new tab</b> (on a phone it may open the Google Maps or Apple Maps app). When you have finished with the map, <b>go back to Mileana</b> to complete the trip. The map does not record anything for you.</div>
+<div class="phone">
+<div class="btn y">Open Route in Google Maps</div><br>
+<div class="c stop"><b>1. Smith family</b> | 250 Example Ave<div class="row"><div class="btn o">&#9650;</div><div class="btn o tap">&#9660;</div><div class="btn o">Remove</div></div></div>
+<div class="c stop two"><b>2. Jones</b> | 80 Sample Rd<div class="row"><div class="btn o">&#9650;</div><div class="btn o">&#9660;</div><div class="btn o">Remove</div></div></div>
+</div>
+
+<h3><span class="n">3</span>Start the trip (when you leave)</h3>
+<p>Tap <b>Home</b>, check <b>Starting odo</b>, tap <b>Start Trip</b>. Your planned places appear on the screen.</p>
+
+<h3><span class="n">4</span>Drive there, then tap &ldquo;Arrived&rdquo;</h3>
+<p><b>Go</b> opens directions to that place. When you get there, come back to Mileana and tap <b>Arrived</b>.</p>
+<div class="phone">
+<div class="t">Planned (2)</div>
+<div class="c stop"><b>1. Smith family</b> | 250 Example Ave<div class="row"><div class="btn y tap">Arrived</div><div class="btn o">Go</div></div></div>
+<div class="c stop two"><b>2. Jones</b> | 80 Sample Rd<div class="row"><div class="btn y">Arrived</div><div class="btn o">Go</div></div></div>
+</div>
+
+<h3><span class="n">5</span>Check and save the stop</h3>
+<p>Client, address and an <b>estimated</b> odometer are already filled in. Correct the odometer to what the dashboard shows, then tap <b>Save Stop</b>. That place leaves the planned list.</p>
+<p>Repeat steps 4 and 5 for each place. An unexpected visit? Use <b>Add Stop</b>.</p>
+
+<h3><span class="n">6</span>End the trip</h3>
+<p>Tap <b>End Trip</b> and follow the next section.</p>
+</section>
+
+<section class="b" id="end">
+<h2>Ending a trip (both ways)</h2>
+<p><b>Ending odo</b> is estimated for you: correct it to what the dashboard shows. The address is already home. Tap <b>Save Trip</b>, then <b>Yes</b>.</p>
+<div class="phone">
+<div class="t s">End Trip</div><div class="c">
+<div class="f"><span>Ending odo</span><div class="i">1274</div></div>
+<div class="pin"><b>&#128205;</b><div class="i">Your home address</div></div>
+<div class="btn g tap">&#10003; Save Trip</div><div class="btn o">Cancel</div></div>
+</div>
+<h3><span class="n">!</span>The app asks before it acts</h3>
+<p>Before saving, cancelling or deleting, a window appears. Read it, then tap <b>Yes</b> to go on or <b>No</b> to change nothing. If something is missing or wrong, a window says what; tap <b>OK</b> and fix it.</p>
+<div class="phone"><div class="c win"><p>Save and finish this business trip?</p><br><div class="row"><div class="btn o">No</div><div class="btn g tap">Yes</div></div></div></div>
+<p>You will see it for: <b>Save Trip</b>, <b>Cancel Trip</b>, <b>Remove</b> (a planned stop), <b>Delete Trip</b>, <b>Clean Logs</b> and <b>Restore</b>.</p>
+<div class="tip"><b>Nothing is recorded as a finished trip until you tap Save Trip.</b> If a trip stays open, open Home and end it.</div>
+</section>
+
+<section class="b" id="settings">
+<h2>Settings</h2>
+<p>Tap <b>Settings</b> at the bottom. You normally set these <b>once</b>.</p>
+<div class="phone">
+<div class="c"><div class="f"><span>Default map</span><div class="i">Google Maps &#9662;</div></div>
+<div class="f"><span>State</span><div class="i">Nevada &#9662;</div></div></div>
+<div class="c"><div class="t">Home address</div><div class="i">Your home address</div><div class="btn g">Save Home Address</div></div>
+<div class="bar"><span>Home</span><span>Plan</span><span>History</span><span>Reports</span><b>Settings</b></div>
+</div>
+<table>
+<tr><td>Default map</td><td>Which map <b>Go</b> and <b>Open Route</b> use: Google Maps or Apple Maps.</td></tr>
+<tr><td>State</td><td>Address suggestions come from this state. Leave it on Nevada.</td></tr>
+<tr><td>Last odometer</td><td>The reading that will start your next trip. It updates by itself after each trip; change it only if it is wrong, then tap <b>Save Odometer</b>.</td></tr>
+<tr><td>Home address</td><td>Fills in the start and end of a trip, and replaces the word &ldquo;home&rdquo;. Tap <b>Save Home Address</b>.</td></tr>
+<tr><td>Highlight the next step</td><td>The blue glow. Untick it when you no longer need it.</td></tr>
+<tr><td>Sync between devices</td><td>Keeps your phone and computer the same. It is set up once with a private access key. Check that it says <b>Synced</b>; <b>Sync Now</b> does it immediately. Do not tap <b>Disconnect</b>. If it asks which copy to keep, ask for help before choosing.</td></tr>
+<tr><td>Download full JSON backup</td><td>Saves a safety copy of everything. Do it now and then.</td></tr>
+<tr><td>Restore a JSON backup</td><td><b>Replaces all your records</b> with the file. Use it only to recover lost data.</td></tr>
+</table>
+</section>
+
+<section class="a">
+<h2>Good to know</h2>
+<table>
+<tr><td>Type the word &ldquo;home&rdquo;</td><td>In any address box it becomes your home address.</td></tr>
+<tr><td>Made a mistake in a saved trip</td><td><b>History</b> &rarr; <b>Edit Trip</b>.</td></tr>
+<tr><td>Delete a saved trip</td><td><b>History</b> &rarr; tap the date &rarr; <b>Delete Trip</b>.</td></tr>
+<tr><td>Started a trip by mistake</td><td><b>Cancel Trip</b>, at the bottom of the trip screen. It asks you to confirm; the trip and its stops are not saved.</td></tr>
+<tr><td>The odometer estimate</td><td>It is only a guess from the map. The dashboard is always right.</td></tr>
+<tr><td>The <b>Clean Logs</b> button (Reports)</td><td>It deletes trips. Leave it alone unless you mean to.</td></tr>
+</table>
+</section>
+</main>
+
+</body>
+</html>
