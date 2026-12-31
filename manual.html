@@ -42,7 +42,7 @@ table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;ove
 td{padding:10px;border-bottom:1px solid #dde5f0;vertical-align:top}td:first-child{font-weight:700;width:42%}
 @media print{body{background:#fff}.phone{-webkit-print-color-adjust:exact;print-color-adjust:exact}h3,.phone{break-inside:avoid}}
 .phone .t.s{display:flex;gap:7px;align-items:center}.phone .t.s::after{content:'?';margin-left:auto;border:1px solid #6b809b;border-radius:8px;padding:0 10px}
-.phone .btn{border-radius:8px}.ct{text-align:center;color:#a9b8cf;margin-top:12px}
+.phone .t.s .m{margin-left:auto;border:1px solid #6b809b;border-radius:8px;padding:0 6px}.phone .t.s.map::after{margin-left:0}.phone .x{float:right;margin-left:6px;border:1px solid #6b809b;border-radius:6px;padding:0 6px}.phone .btn{border-radius:8px}.ct{text-align:center;color:#a9b8cf;margin-top:12px}
 </style>
 </head>
 <body>
@@ -117,12 +117,13 @@ td{padding:10px;border-bottom:1px solid #dde5f0;vertical-align:top}td:first-chil
 </div>
 
 <h3><span class="n">2</span>Put them in the order you will drive</h3>
-<p>Use &#9650; &#9660; to move a stop up or down. <b>Remove</b> deletes it. <b>Open Route</b> shows the whole trip on the map.</p>
+<p>Use &#9650; &#9660; to move a stop up or down. <b>&#10005;</b> in the corner removes it. The <b>map</b> button next to <b>?</b> at the top shows the whole route.</p>
+<p>After <b>Add to Plan</b> the app works out the distance. Tap <b>Cancel</b> if you do not want to wait; <b>Calculate</b> on that stop gets it later.</p>
 <div class="tip"><b>The map opens in a new tab</b> (on a phone it may open the Google Maps or Apple Maps app). When you have finished with the map, <b>go back to Mileana</b> to complete the trip. The map does not record anything for you.</div>
 <div class="phone">
-<div class="btn y">Open Route in Google Maps</div><br>
-<div class="c stop"><b>1. Smith family</b> | 250 Example Ave<div class="row"><div class="btn o">&#9650;</div><div class="btn o tap">&#9660;</div><div class="btn o">Remove</div></div></div>
-<div class="c stop two"><b>2. Jones</b> | 80 Sample Rd<div class="row"><div class="btn o">&#9650;</div><div class="btn o">&#9660;</div><div class="btn o">Remove</div></div></div>
+<div class="t s map">Plan Stops<span class="m">&#128506;</span></div>
+<div class="c stop"><span class="x">&#10005;</span><b>1. Smith family</b> | 250 Example Ave<div class="row"><div class="btn o">&#9650;</div><div class="btn o tap">&#9660;</div><div class="btn" style="visibility:hidden">Calculate</div></div></div>
+<div class="c stop two"><span class="x">&#10005;</span><b>2. Jones</b> | 80 Sample Rd<div class="row"><div class="btn o">&#9650;</div><div class="btn o">&#9660;</div><div class="btn o">Calculate</div></div></div>
 </div>
 
 <h3><span class="n">3</span>Start the trip (when you leave)</h3>
@@ -156,7 +157,7 @@ td{padding:10px;border-bottom:1px solid #dde5f0;vertical-align:top}td:first-chil
 <h3><span class="n">!</span>The app asks before it acts</h3>
 <p>Before saving, cancelling or deleting, a window appears. Read it, then tap <b>Yes</b> to go on or <b>No</b> to change nothing. If something is missing or wrong, a window says what; tap <b>OK</b> and fix it.</p>
 <div class="phone"><div class="c win"><p>Save and finish this business trip?</p><br><div class="row"><div class="btn o">No</div><div class="btn g tap">Yes</div></div></div></div>
-<p>You will see it for: <b>Save Trip</b>, <b>Cancel Trip</b>, <b>Remove</b> (a planned stop), <b>Delete Trip</b> and <b>Restore</b>.</p>
+<p>You will see it for: <b>Save Trip</b>, <b>Cancel Trip</b>, <b>&#10005;</b> (removing a planned stop), <b>Delete Trip</b> and <b>Restore</b>.</p>
 <div class="tip"><b>Nothing is recorded as a finished trip until you tap Save Trip.</b> If a trip stays open, open Home and end it.</div>
 </section>
 
